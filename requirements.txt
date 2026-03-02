@@ -1,0 +1,25 @@
+python-docx==0.8.11
+requests==2.32.3
+beautifulsoup4==4.12.2
+python-dotenv==1.0.0
+lxml==5.3.0
+
+# PDF parsing
+pdfplumber==0.11.4
+
+# OCR support (optional – also requires Tesseract installed on your OS)
+# Download Tesseract: https://github.com/UB-Mannheim/tesseract/wiki
+pytesseract==0.3.13
+pdf2image==1.17.0
+Pillow==10.4.0
+
+# Structured data (CSV / Excel)
+pandas==2.2.2
+openpyxl==3.1.5
+
+# Live web search (no API key needed)
+duckduckgo-search==6.3.7
+
+# LLM – Ollama (local, no API key needed)
+# Install Ollama from https://ollama.com and run: ollama pull llama3
+# (uses requests library already listed above)
